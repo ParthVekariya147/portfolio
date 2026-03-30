@@ -523,7 +523,7 @@ function Hero() {
         <div className="hero-grid" style={{ display: "grid", gridTemplateColumns: "1.1fr auto", gap: 48, alignItems: "center" }}>
           {/* Left */}
           <div>
-            <p className="sec-label" style={{ marginBottom: 16 }}>// Initializing system...</p>
+            <p className="sec-label" style={{ marginBottom: 16 }}>{"// Initializing system..."}</p>
 
             <div style={{ marginBottom: 16 }}>
               <span style={{
@@ -660,7 +660,7 @@ function About() {
   return (
     <section id="about" style={{ background: "var(--bg1)" }}>
       <div className="container">
-        <Reveal><p className="sec-label">// About.exe</p></Reveal>
+        <Reveal><p className="sec-label">{"// About.exe"}</p></Reveal>
         <Reveal><h2 className="sec-title">About <span>Me</span></h2></Reveal>
 
         <div className="about-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 48, alignItems: "start" }}>
@@ -846,7 +846,7 @@ function Skills() {
   return (
     <section id="skills">
       <div className="container">
-        <Reveal><p className="sec-label">// Skills.json</p></Reveal>
+        <Reveal><p className="sec-label">{"// Skills.json"}</p></Reveal>
         <Reveal><h2 className="sec-title">Technical <span>Arsenal</span></h2></Reveal>
 
         <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 24 }}>
@@ -913,7 +913,7 @@ function Projects() {
   return (
     <section id="projects" style={{ background: "var(--bg1)" }}>
       <div className="container">
-        <Reveal><p className="sec-label">// Projects[]</p></Reveal>
+        <Reveal><p className="sec-label">{"// Projects[]"}</p></Reveal>
         <Reveal><h2 className="sec-title">Core <span>Projects</span></h2></Reveal>
 
         <div className="projects-layout">
@@ -982,7 +982,7 @@ function Contact() {
   return (
     <section id="contact">
       <div className="container">
-        <Reveal><p className="sec-label">// Contact.init()</p></Reveal>
+        <Reveal><p className="sec-label">{"// Contact.init()"}</p></Reveal>
         <Reveal><h2 className="sec-title">Get In <span>Touch</span></h2></Reveal>
 
         <div className="contact-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 48 }}>
