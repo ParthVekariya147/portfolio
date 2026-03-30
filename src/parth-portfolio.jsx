@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef} from "react";
 import { motion } from "framer-motion";
 
 const profileImage = `${process.env.PUBLIC_URL}/IMG_20251127_120501.jpg.jpeg`;
